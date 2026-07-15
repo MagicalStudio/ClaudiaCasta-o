@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "build": "vite build",
+    "build:docs": "vite build --outDir docs",
     "dev": "vite"
   },
   "dependencies": {
